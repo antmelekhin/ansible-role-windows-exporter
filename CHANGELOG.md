@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.5](https://github.com/antmelekhin/ansible-role-windows-exporter/compare/v3.3.4...v3.3.5) (2026-12-16)
+
+
+### Fixes
+
+* **version:** windows_exporter updated to `0.32.2` release ([#60](https://github.com/antmelekhin/ansible-role-windows-exporter/issues/60)) ([6f47f27](https://github.com/antmelekhin/ansible-role-windows-exporter/commit/6f47f2774756bd6237c3febe0f34f5269bf3b2cf))
+
 ## [3.3.4](https://github.com/antmelekhin/ansible-role-windows-exporter/compare/v3.3.3...v3.3.4) (2026-11-03)
 
 
